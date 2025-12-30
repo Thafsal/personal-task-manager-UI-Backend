@@ -1,0 +1,1 @@
+module.exports=require("mongoose").model("Task",new (require("mongoose")).Schema({user:String,title:String,completed:Boolean}));

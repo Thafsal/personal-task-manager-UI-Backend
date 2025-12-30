@@ -1,0 +1,1 @@
+Run server and client separately. Edit server/.env.
